@@ -1,0 +1,17 @@
+# Selenium 参数化搜索测试工具依赖
+
+# 核心依赖
+selenium>=4.15.0
+
+# 可选：自动管理浏览器驱动（强烈推荐）
+webdriver-manager>=4.0.0
+
+# Python 标准库（无需安装）
+# - os
+# - re
+# - time
+# - csv
+# - logging
+# - datetime
+# - argparse
+
